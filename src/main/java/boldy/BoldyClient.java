@@ -15,7 +15,7 @@ public class BoldyClient implements ClientModInitializer {
         BoldyHud.register();
         KeyMapping.Category category = KeyMapping.Category.register(Identifier.fromNamespaceAndPath("boldy", "main"));
         KeyMapping open = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-            "Open Boldy Client", InputConstants.Type.KEYSYM, InputConstants.KEY_RSHIFT, category));
+"Open Boldy Client", InputConstants.KEY_RSHIFT, category));
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (open.consumeClick()) client.gui.setScreen(new BoldyScreen());
         });
