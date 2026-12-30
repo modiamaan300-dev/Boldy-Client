@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"boldy","version":"1.0.0","name":"Boldy Client","environment":"client",
+"entrypoints":{"client":["boldy.BoldyClient"]},"mixins":["boldy.mixins.json"],
+"depends":{"minecraft":"26.3","fabricloader":">=0.19.5","fabric-api":"*"}}
